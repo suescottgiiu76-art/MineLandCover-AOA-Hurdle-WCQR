@@ -1,0 +1,43 @@
+{
+  "seeds": [
+    11,
+    23,
+    37,
+    41,
+    53,
+    67,
+    79,
+    83,
+    97,
+    105,
+    109,
+    127,
+    139,
+    149,
+    163,
+    173,
+    181,
+    191,
+    211,
+    223
+  ],
+  "final_scope": "c6d2588d1d7b6155ba7f5c80954966b303d922ac882d209023ff199d88345424",
+  "catboost_prediction_rows": 4264800,
+  "route_A_threads": 4,
+  "new_branch_cpu_processes": 4,
+  "old_accelerated_verified_result": {
+    "all_members_sha256_verified": true,
+    "scope": "9ad61b0f940f153a018b29bbe45ce865fe5c71745a5d1baf959e39e7d59bd6c7",
+    "elapsed_compute_including_packaging_seconds": 319.87600000000384,
+    "selected": [
+      {
+        "path": "MineLandCover_RouteAB_Accelerated_Results.zip",
+        "bytes": 122786924,
+        "sha256": "f4bd1fce0a3e3cc5f352c72eedd8e3981a262c80160aaa0ad0dd4b0db77a6606"
+      }
+    ]
+  },
+  "main_last_phase_elapsed_seconds": 238.11000000000058,
+  "reference_seed": 105,
+  "bootstrap_replicates": 2000
+}

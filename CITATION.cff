@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or frozen summary tables, please cite this work."
+title: "MineLandCover-AOA-Hurdle-WCQR: Shift-Aware Hurdle Quantile Regression and Weighted Conformal Calibration for Cross-Continental Prediction of Mining Land-Cover Transitions"
+authors:
+  - family-names: "[Author Last Name]"
+    given-names: "[Author First Name]"
+version: "1.0.0"
+date-released: "2026-11-27"
+license: "MIT"
